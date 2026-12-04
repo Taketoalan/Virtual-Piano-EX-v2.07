@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Virtual Piano EX v2.07
+GenericName=Piano virtual
+Comment=Piano virtual con teclas del ordenador configurables
+Exec=virtual-piano-ex
+Icon=virtual-piano-ex
+Terminal=false
+Categories=AudioVideo;Audio;Music;
+Keywords=piano;teclado;musica;virtual;midi;
+StartupNotify=true
+StartupWMClass=virtual-piano-ex

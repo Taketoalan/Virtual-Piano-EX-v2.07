@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b2e3b"/>
+      <stop offset="1" stop-color="#101117"/>
+    </linearGradient>
+    <linearGradient id="white" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffef8"/>
+      <stop offset="1" stop-color="#d7d7db"/>
+    </linearGradient>
+    <linearGradient id="black" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#33343e"/>
+      <stop offset="1" stop-color="#050509"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f2c14e"/>
+      <stop offset="1" stop-color="#e08a2e"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="8" y="8" width="240" height="240" rx="42" fill="url(#background)"/>
+  <rect x="8.75" y="8.75" width="238.5" height="238.5" rx="41.25" fill="none"
+        stroke="#f2c14e" stroke-opacity="0.35" stroke-width="1.5"/>
+
+  <rect x="28" y="60" width="200" height="10" rx="5" fill="url(#accent)"/>
+  <rect x="24" y="72" width="208" height="124" rx="8" fill="#3a1014"/>
+
+  <g stroke="#1a1b22" stroke-width="1.5">
+    <rect x="28" y="78" width="28.57" height="110" rx="4" fill="url(#white)"/>
+    <rect x="56.57" y="78" width="28.57" height="110" rx="4" fill="url(#white)"/>
+    <rect x="85.14" y="78" width="28.57" height="110" rx="4" fill="url(#white)"/>
+    <rect x="113.71" y="78" width="28.57" height="110" rx="4" fill="url(#white)"/>
+    <rect x="142.28" y="78" width="28.57" height="110" rx="4" fill="url(#white)"/>
+    <rect x="170.85" y="78" width="28.57" height="110" rx="4" fill="url(#white)"/>
+    <rect x="199.42" y="78" width="28.58" height="110" rx="4" fill="url(#white)"/>
+  </g>
+
+  <g fill="url(#black)" stroke="#050509" stroke-width="1">
+    <rect x="49" y="78" width="16" height="68" rx="3"/>
+    <rect x="77.5" y="78" width="16" height="68" rx="3"/>
+    <rect x="134.6" y="78" width="16" height="68" rx="3"/>
+    <rect x="163.2" y="78" width="16" height="68" rx="3"/>
+    <rect x="191.8" y="78" width="16" height="68" rx="3"/>
+  </g>
+
+  <circle cx="138" cy="203" r="4" fill="url(#accent)"/>
+</svg>
