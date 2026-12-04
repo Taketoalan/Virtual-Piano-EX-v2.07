@@ -7,7 +7,7 @@ permite **configurar libremente qué tecla del ordenador toca cada nota**.
 Icono de la Aplicación
 ![icono](data/virtual-piano-ex.svg)
 
-Captura de Imágenes de la Aplicación![img1](data/img1.png)
+Captura de Ventana Principal de la Aplicación![img1](data/img1.png)
 
 Captura de la Ventana de configuración de la Aplicación![img2](data/img2.png)
 
